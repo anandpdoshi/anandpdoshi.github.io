@@ -7,23 +7,274 @@ src: /assets/projects/plenty/plenty-thumbnail.jpg
 sitemap: false
 ---
 
-<div class="row align-items-end">
-    <div class="col-lg-6">
-        <p>
-            Hello friend! &#128075; <br />
-            My work at Plenty is under a non-disclosure agreement. Although I have been careful not to reveal anything that could impact the company, you can
-            never be too careful. So, I have password protected this PDF. Please reach out to me at <a
-                href="mailto:hello@apd.is?subject=Requesting password for: {{ page.title }}&body=Hi Anand. I would like to know more about your work at Plenty. Please send me the password for: {{ page.title }}. Thanks!">hello@apd.is</a>
-            for the password.
-        </p>
-    </div>
-    <div class="col-lg-6">
-        <p>
-            Also, if you find it inconvenient to read the document below within the browser, you can <a
-                href="/js/pdfjs/web/viewer.html?file=/assets/projects/plenty//nurturing-nature-at-plenty-protected.pdf"
-                target="_blank">download it</a> and view it in your favorite app.
-        </p>
+<h2 class="lead">
+   How do you compress 2 months of plant growth into 2 weeks?
+</h2>
+
+<figure class="item">
+    <a href="/assets/projects/plenty/plenty-thumbnail.jpg" target="_blank" class="no-decoration">
+        <img src="/assets/projects/plenty/plenty-thumbnail.jpg" alt="A grower looking at greens in the grow room" />
+    </a>
+</figure>
+
+<p class="my-5">
+    One way to achieve this would be through indoor hydroponic farming in a highly controlled
+    environment with tight feedback loops. In such a farm, growers need to control every aspect of the
+    environment and nutrients that a plant experiences over its lifetime: from seeds to leaves ready for
+    harvest. Things can go south quickly in such an efficient yet highly sensitive system, if even one
+    aspect of it takes an unexpected turn. 
+    <strong>It's a lot like nurturing a premature baby in an incubator.</strong>
+</p>
+
+<p class="lead my-5">
+    <strong>At Plenty, I designed and built user interfaces, that enabled us to nurture millions of plants,
+    monitor their vitals, and grow some of the tastiest produce that exists today.
+    </strong>
+</p>
+
+<figure class="item my-5">
+    <a href="/assets/projects/plenty/plenty-ui-overview.jpg" target="_blank" class="no-decoration">
+        <img src="/assets/projects/plenty/plenty-ui-overview.jpg" alt="A collage of the various interfaces designed and built at Plenty" class="mw-100" />
+    </a>
+</figure>
+
+<hr class="my-5">
+
+<!-- Early Prototype -->
+
+<h2>Early Prototype</h2>
+
+<p>
+    I worked on an early prototype for such an interface as part of a take-home exercise as
+    part of the hiring process. It involved a simplified problem statement, described as:
+</p>
+
+<blockquote class="mb-5">
+    Plants are growing in various "grow rooms" at a facility where each room has its own
+    environment and crop isolated from the other rooms. Plant scientists would like to
+    control the room temperatures on a per-room basis.
+    <ul class="mt-3 mb-0">
+        <li>Lookup a room in a UI to see the temperature schedule for that room.</li>
+        <li>Specify that temperature schedule for each room from the same UI at the hourly level.</li>
+    </ul>
+</blockquote>
+
+<h3>Online Research &rarr; Mood Board &rarr; Sketching &rarr; Code</h3>
+
+<p>
+    Due to time constraints, I narrowed down the scope of research to <em>scheduling</em> interfaces.
+    Being a long time user of Accuweather iOS app, I took inspiration from the forecast
+    timeline widget, and combined it with the concept of an equalizer, with a focus on
+    direct manipulation of temperature on a 24hr timeline. I then implemented the design
+    using D3js.
+</p>
+
+<figure class="border my-5">
+    <a href="/assets/projects/plenty/plenty-take-home.webm" target="_blank" class="no-decoration">
+        <video src="/assets/projects/plenty/plenty-take-home.webm" 
+            class="mw-100" playsinline autoplay muted loop
+            style="clip-path: inset(0 0 2px 0);">
+        </video>
+    </a>
+    <figcaption>Early prototype: Daily Temperature Schedules interface</figcaption>
+</figure>
+
+<hr class="my-5">
+
+<!-- 1st Iteration -->
+
+<h2>1st Iteration</h2>
+
+<p>
+    As my first project at Plenty, I chose to work on such a scheduling interface. At that
+    time, users would fill in the desired schedule of various controls like temperature,
+    humidity, CO2, light levels, nutrient levels, etc., into a spreadsheet. One of the team
+    would then run a script to update the schedule to these desired values from the
+    spreadsheet. As you can see, the situation was frustrating for both the users and
+    developers. There was a need for an interface to define the schedule of various
+    controls, specify a range of valid values, and notify users if sensed values were
+    out of acceptable range, with the goal of growing highly nutritious plants.
+</p>
+
+<h3 style="text-wrap: balance;">5 Interviews &rarr; Affinity Mapping &rarr; User Stories &rarr; Sketching &rarr; Wireframes &rarr; Interactive Mocks &rarr; User Testing &rarr; Refinement</h3>
+
+<p>
+    I interviewed 5 distinct types of users: a grower, a production manager, an operations
+    manager, a general manager, and a software engineer. These diverse users led to a broad
+    set of needs. I then used an affinity map to group similar needs, and defined user stories.
+    The interviews also revealed the frustration of having noisy and often false-positive
+    alerts that would disturb the sleep of growers.
+</p>
+
+<blockquote class="my-5">
+    "Equipments have inherent delays in their operations. As a grower, I
+    should be able to flexibly define periods when I expect delays and
+    should not be warned in that period if sensed values are out of
+    acceptable range."
+</blockquote>
+
+<p>
+    I used the various use cases to iterate on the sketches of wireframes and various
+    components, then made further design decisions when iterating on the digital
+    wireframes and interactive mock. Like before, I used a direct manipulation approach in
+    the interface. User tests not only helped reveal some glaring flaws in my designs, but also
+    sparked conversations about new needs. Due to time constraints, I opted to forgo
+    creation of high-fidelity mocks. The research and design phase took about 2 weeks.
+</p>
+
+<div class="border my-5">
+    <div class="row">
+        <figure class="item col-md-6">
+            <a href="/assets/projects/plenty/Control-v0.1-25.avif" target="_blank" class="no-decoration">
+                <img src="/assets/projects/plenty/Control-v0.1-25.avif" alt="" class="mw-100" />
+            </a>
+        </figure>
+
+        <figure class="item col-md-6">
+            <a href="/assets/projects/plenty/controls-interaction-variations-27-with-background.avif" target="_blank" class="no-decoration">
+                <img src="/assets/projects/plenty/controls-interaction-variations-27-with-background.avif" alt="" class="mw-100" />
+            </a>
+        </figure>
+
+        <figure class="item col-md-12">
+            <a href="/assets/projects/plenty/alerts-list-editing-refined-29-small.avif" target="_blank" class="no-decoration">
+                <img src="/assets/projects/plenty/alerts-list-editing-refined-29-small.avif" 
+                    alt="" 
+                    class="mw-100"
+                />
+            </a>
+            <figcaption>Interface to define set points and acceptable values</figcaption>
+        </figure>
     </div>
 </div>
 
-<iframe src="/js/pdfjs/web/viewer.html?file=/assets/projects/plenty//nurturing-nature-at-plenty-protected.pdf" style="width: 100%; height: calc(60vh)" />
+<div class="border my-5">
+    <div class="row">
+        <figure class="item col-md-6">
+            <a href="/assets/projects/plenty/Env-Concept-33.avif" target="_blank" class="no-decoration">
+                <img src="/assets/projects/plenty/Env-Concept-33.avif" alt="" class="mw-100" />
+            </a>
+        </figure>
+        <div class="row col-md-6">
+            <figure class="item my-5">
+                <a href="/assets/projects/plenty/Env-Summary-37.avif" target="_blank" class="no-decoration">
+                    <img src="/assets/projects/plenty/Env-Summary-37.avif" alt="" class="mw-100" />
+                </a>
+            </figure>
+            <figure class="item my-5">
+                <a href="/assets/projects/plenty/Env-Summary-with-Extended-39.avif" target="_blank" class="no-decoration">
+                    <img src="/assets/projects/plenty/Env-Summary-with-Extended-39.avif" alt="" class="mw-100" />
+                </a>
+            </figure>
+        </div>
+        <figure class="col-md-12">
+            <figcaption>Iterating on the monitoring interface</figcaption>
+        </figure>
+    </div>
+</div>
+
+<figure class="item border my-5">
+    <a href="/assets/projects/plenty/env-dashboard-with-correlate-35.avif" target="_blank" class="no-decoration">
+        <img src="/assets/projects/plenty/env-dashboard-with-correlate-35.avif" alt="Environment Monitoring Dashboard showing current values, trends, and alerts" class="mw-100" />
+    </a>
+    <figcaption>Environment Monitoring Dashboard</figcaption>
+</figure>
+
+<hr class="my-5">
+
+<!-- Development & Incremental Updates -->
+
+<h2>Development &amp; Incremental Updates</h2>
+
+<p>
+    The need for flexible acceptable values needed a significant change in the backend code,
+    and development of new components in the front-end that supported such an
+    interaction. While still in development, the scope of this project was extended to
+    support new needs, the most significant of which was an additional type of acceptable
+    values. The interface supports defining set points, spec limits and control limits for each
+    type of environmental control.
+</p>
+
+<p>
+    Since the spec and control limits overlap, it posed a significant accessibility issue to our
+    colorblind users. I solved this problem using distinctive pattern fills for each layer.
+</p>
+
+<p>
+    Over time, new functionality was added to the interface that enabled copying schedules,
+    defining schedules of flexible periodicity (not just 24 hrs), a line to signify current time,
+    and changing the interpolation method for schedule values.
+</p>
+
+<figure class="border my-5">
+    <a href="/assets/projects/plenty/plenty-controls.webm" target="_blank" class="no-decoration">
+        <video src="/assets/projects/plenty/plenty-controls.webm" 
+            class="mw-100" playsinline autoplay muted loop>
+        </video>
+    </a>
+    <figcaption>Video showing interactive editing of set points and spec limits</figcaption>
+</figure>
+
+<hr class="my-5">
+
+<!-- 2nd Iteration -->
+
+<h2>2nd Iteration</h2>
+
+<p>
+    The 1st iteration was conceived at a time when we had manual, small scale rooms with
+    about 5-10 environmental controls at room scale. However, our new automated farm,
+    Tigris, was designed to provide granular control per region of each room. This scaled the
+    number of controls per room to over 80.
+</p>
+
+<p>
+    <strong>The information architecture that worked on our smaller scale farms, was now
+    inadequate to handle the new farm.</strong> And, our future farms are likely to be much
+    larger than Tigris, with an even larger number of controls per room.
+</p>
+
+<h3>Survey &rarr; Interviews &rarr; Sketches &rarr; Wireframes &rarr; HiFi Mocks</h3>
+
+<p>
+    Although users were vocal about bugs in the interface, they were hesitant to do the same
+    for usability issues. I sent out a survey to get subjective feedback about the interface and
+    find prospective users to interview for the 2nd iteration. The survey and the interviews
+    revealed several usability issues, primarily related to information hierarchy, and the drag-
+    and-drop manipulation interface of the timeline.
+</p>
+
+<blockquote class="my-5">
+    "The controls interface allows for too much flexibility and granularity,
+    such that it becomes difficult to quickly make handful of specific
+    adjustments to these ranges. Dragging the set points to a specific value
+    becomes tricky"
+</blockquote>
+
+<p>
+    I attempted to solve the information architecture problem by introducing "Select-Filter-
+    Group" paradigm. The user selects the area of interest, filters desired controls, and can
+    group similar schedules into a single recipe.
+</p>
+
+<figure class="item border my-5">
+    <a href="/assets/projects/plenty/48-hr-schedules-44.avif" target="_blank" class="no-decoration">
+        <img src="/assets/projects/plenty/48-hr-schedules-44.avif" alt="" class="mw-100" />
+    </a>
+    <figcaption>Controls Interface v2, codenamed Recipes</figcaption>
+</figure>
+
+<div class="border my-5">
+    <figure class="item">
+        <a href="/assets/projects/plenty/pasted-image-46.avif" target="_blank" class="no-decoration">
+            <img src="/assets/projects/plenty/pasted-image-46.avif" alt="" class="mw-100" />
+        </a>
+    </figure>
+
+    <figure class="item">
+        <a href="/assets/projects/plenty/Env-Historical-Values-52-with-background.avif" target="_blank" class="no-decoration">
+            <img src="/assets/projects/plenty/Env-Historical-Values-52-with-background.avif" alt="" class="mw-100" />
+        </a>
+        <figcaption>Environment Monitoring Dashboard v2</figcaption>
+    </figure>
+</div>
