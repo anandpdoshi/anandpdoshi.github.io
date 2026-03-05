@@ -1,0 +1,19 @@
+[tools]
+ruby = "3.3.7"
+
+[tasks.install]
+run = "bundle install"
+description = "Install gem dependencies"
+
+[tasks.serve]
+depends = ["install"]
+run = """
+bundle exec sass --watch scss/website.scss:css/bootstrap.css --embed-source-map --embed-sources &
+bundle exec jekyll serve --livereload
+"""
+description = "Start Jekyll dev server with SCSS compilation"
+
+[tasks.build]
+depends = ["install"]
+run = "bundle exec jekyll build"
+description = "Build the site"

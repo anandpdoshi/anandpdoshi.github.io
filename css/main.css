@@ -1,12 +1,9 @@
 /* @import url('/css/components.css'); */
 /* @import url('/css/footer.css'); */
 
-
 /* .text-muted {
     color: rgba(0, 0, 0, 0.4) !important;
 } */
-
-
 
 /* animation for text */
 /* .appear-invisible {
@@ -34,12 +31,13 @@ h4, .h4 {
     font-size: 1.3rem;
 } */
 
-h5, .h5 {
-    /*font-family: 'Metropolis Semi';
+h5,
+.h5 {
+  /*font-family: 'Metropolis Semi';
     font-weight: 600;*/
-    /*font-weight: 700;*/
-    /* font-weight: 600; */
-    /*font-size: 1.4rem;*/
+  /*font-weight: 700;*/
+  /* font-weight: 600; */
+  /*font-size: 1.4rem;*/
 }
 
 /* .title-container {
