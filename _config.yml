@@ -1,4 +1,8 @@
 name: "Anand Doshi"
+webrick:
+  mime_types:
+    ".avif": "image/avif"
+    ".webp": "image/webp"
 highlighter: rouge
 timezone: Asia/Kolkata
 markdown: kramdown

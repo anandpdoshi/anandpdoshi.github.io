@@ -4,195 +4,219 @@
 
 .content-container,
 .footer-container {
-    margin-top: 2.5rem;
-    margin-bottom: 2.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
 }
 
 header {
-    font-weight: $semi;
+  font-weight: $semi;
 }
 
 .heading-row {
-    h3 {
-        font-weight: $extra;
-    }
+  h3 {
+    font-weight: $extra;
+  }
 }
 
 .project-row {
-    margin-top: 2rem;
-    margin-left: -15px;
-    margin-right: -3rem;
-    position: relative;
+  margin-top: 2rem;
+  margin-left: -15px;
+  margin-right: -3rem;
+  position: relative;
 
-    .project-col {
-        padding-bottom: 3rem;
-        padding-left: 15px;
-        padding-right: 3rem;
-    }
+  .project-col {
+    padding-bottom: 3rem;
+    padding-left: 15px;
+    padding-right: 3rem;
+  }
 
-    .tags {
-        font-size: 1rem;
-    }
+  .tags {
+    font-size: 1rem;
+  }
 
-    .tag {
-        // @extend .text-muted;
-        display: inline-block;
-        font-weight: $normal;
-        border-radius: 0.1rem;
-        border: 1px solid $black;
-        padding: 0.2rem 0.5rem 0.15rem;
-        margin-bottom: 0.75rem;
-        font-weight: $bold;
-    }
+  .tag {
+    // @extend .text-muted;
+    display: inline-block;
+    font-weight: $normal;
+    border-radius: 0.1rem;
+    border: 1px solid $black;
+    padding: 0.2rem 0.5rem 0.15rem;
+    margin-bottom: 0.75rem;
+    font-weight: $bold;
+  }
 
-    h4 {
-        font-weight: $bold;
-    }
+  h4 {
+    font-weight: $bold;
+  }
 
-    .more-wrapper {
-        padding-right: 3rem;
-    }
+  .more-wrapper {
+    padding-right: 3rem;
+  }
 }
 
 article {
-    font-family: $bodyFont, sans-serif;
-    font-size: 1.4rem;
-    font-weight: $normal;
-    position: relative;
-    // line-height: 1.6;
+  font-family: $bodyFont, sans-serif;
+  font-size: 1.4rem;
+  font-weight: $normal;
+  position: relative;
+  // line-height: 1.6;
 
-    p {
-        margin-bottom: 2rem;
+  p {
+    margin-bottom: 2rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .h1,
+  .h2,
+  .h3,
+  .h4,
+  .h5,
+  .h6,
+  label,
+  .label,
+  figure,
+  .pswp {
+    font-family: $titleFont, sans-serif;
+  }
+
+  label,
+  .label,
+  h4,
+  h5 {
+    font-weight: $bold;
+  }
+
+  & > section {
+    margin-bottom: 3rem;
+
+    aside {
+      padding-right: 0 !important;
+
+      & > div,
+      & > figure {
+        padding-bottom: 15px;
+        padding-right: 15px;
+      }
     }
+  }
 
-    h1, h2, h3, h4, h5, h6,
-    .h1, .h2, .h3, .h4, .h5, .h6,
-    label, .label,
-    figure, .pswp {
-        font-family: $titleFont, sans-serif;
+  p > a {
+    border-bottom: 1px solid #000;
+
+    &:hover,
+    &:active,
+    &:focus {
+      border-bottom: 2px solid #000;
     }
+  }
 
-    label, .label, h4, h5 {
-        font-weight: $bold;
+  @include media-breakpoint-up(xl) {
+    & > p,
+    & > .lead {
+      max-width: 40rem;
     }
+  }
 
-    & > section {
-        margin-bottom: 3rem;
+  .lead {
+    font-size: 2rem;
+    font-family: $titleFont, sans-serif;
+    margin: 2rem 0;
+    text-wrap: balance;
+    text-wrap: pretty;
 
-        aside {
-            padding-right: 0 !important;
-
-            & > div, & > figure {
-                padding-bottom: 15px;
-                padding-right: 15px;
-            }
-        }
+    strong,
+    .strong {
+      font-weight: $bold;
     }
+  }
 
-    p > a {
-        border-bottom: 1px solid #000;
+  figure {
+    margin: 0;
+  }
 
-        &:hover, &:active, &:focus {
-            border-bottom: 2px solid #000;
-        }
-    }
+  figure figcaption {
+    color: $text-muted;
+    font-size: 80%;
+    font-style: italic;
+    text-align: center;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
 
-    @include media-breakpoint-up(xl) {
-        & > p, & > .lead {
-            max-width: 40rem;
-        }
-    }
+  figure a {
+    display: inline-block;
+  }
 
-    .lead {
-        font-size: 2rem;
-        font-family: $titleFont, sans-serif;
-        margin: 2rem 0;
+  ul > li,
+  ol > li {
+    margin-bottom: 1rem;
+  }
 
-        strong, .strong {
-            font-weight: $bold;
-        }
-    }
+  ul,
+  ol {
+    margin-bottom: 2rem;
+  }
 
-    figure {
-        margin: 0;
-    }
+  blockquote {
+    background: #eee;
+    padding: 2rem;
+  }
 
-    figure figcaption {
-        color: $text-muted;
-        font-size: 80%;
-        font-style: italic;
-        text-align: center;
-        margin-top: 0.5rem;
-        margin-bottom: 1.5rem;
-    }
-
-    figure a {
-        display: inline-block;
-    }
-
-    ul > li,
-    ol > li {
-        margin-bottom: 1rem;
-    }
-
-    ul, ol {
-        margin-bottom: 2rem;
-    }
-
-    blockquote {
-        background: #eee;
-        padding: 2rem;
-    }
-
-    // hr {
-    //     margin-top: 2rem;
-    //     margin-bottom: 2rem;
-    // }
+  // hr {
+  //     margin-top: 2rem;
+  //     margin-bottom: 2rem;
+  // }
 }
 
 .img3by2 {
-    width: 100%;
-    height: 0;
-    padding-bottom: percentage(2 / 3);
-    background-size: cover;
-    background-position: center center;
+  width: 100%;
+  height: 0;
+  padding-bottom: percentage(2 / 3);
+  background-size: cover;
+  background-position: center center;
 }
 
 .footer-container {
-    .social-icon {
-        width: 1.5rem;
-        transition: filter .5s ease-in-out;
-        -webkit-filter: grayscale(100%); /* Ch 23+, Saf 6.0+, BB 10.0+ */
-        filter: grayscale(100%); /* FF 35+ */
+  .social-icon {
+    width: 1.5rem;
+    transition: filter 0.5s ease-in-out;
+    -webkit-filter: grayscale(100%); /* Ch 23+, Saf 6.0+, BB 10.0+ */
+    filter: grayscale(100%); /* FF 35+ */
+
+    &.github-icon {
+      opacity: 0.6;
+    }
+  }
+
+  .email-link {
+    font-size: 2rem;
+    padding-top: 0;
+    margin-top: -0.2rem;
+    margin-bottom: -1rem;
+    color: #666;
+  }
+
+  .nav-link {
+    &:hover,
+    &:focus,
+    &:active {
+      .social-icon {
+        -webkit-filter: grayscale(0%); /* Ch 23+, Saf 6.0+, BB 10.0+ */
+        filter: grayscale(0%); /* FF 35+ */
 
         &.github-icon {
-            opacity: 0.6;
+          opacity: 1;
         }
+      }
+
+      &.email-link {
+        color: #000;
+      }
     }
-
-    .email-link {
-        font-size: 2rem;
-        padding-top: 0;
-        margin-top: -0.2rem;
-        margin-bottom: -1rem;
-        color: #666;
-    }
-
-    .nav-link {
-        &:hover, &:focus, &:active {
-            .social-icon {
-                -webkit-filter: grayscale(0%); /* Ch 23+, Saf 6.0+, BB 10.0+ */
-                filter: grayscale(0%); /* FF 35+ */
-
-                &.github-icon {
-                    opacity: 1;
-                }
-            }
-
-            &.email-link {
-                color: #000;
-            }
-        }
-    }
-
+  }
 }

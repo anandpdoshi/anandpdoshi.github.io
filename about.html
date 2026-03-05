@@ -2,18 +2,81 @@
 layout: portfolio
 title: 'About Me'
 ---
+<section>
+    <h3><strong>Hi, I am Anand</strong></h3>
+        <p>I design interfaces and write code for a living.</p>
+
+        <div class="row">
+            <section class="col-4">
+                <figure class="item">
+                    <a href="/assets/images/anand-doshi-portrait.avif" target="_blank" class="portrait-link">
+                        <img src="/assets/images/anand-doshi-portrait.avif" class="portrait-default">
+                        <img src="/assets/images/anand-doshi-portrait-hover.avif" class="portrait-hover">
+                    </a>
+                </figure>
+            </section>
+        </div>
+</section>
+
+<style>
+    /* I know this is wrong, but I am in a hurry */
+    .portrait-link {
+        display: grid;
+        place-items: center;
+        > * {
+            grid-area: 1 / 1 / -1 / -1;
+        }
+    }
+
+    .portrait-hover {
+        display: none;
+    }
+
+    .portrait-link:hover {
+        .portrait-default {
+            display: none;
+        }
+
+        .portrait-hover {
+            display: block;
+        }
+    }
+</style>
+
 <section class="row">
-    <section class="col-12">
+    <section class="col-xl-7">
+        
+
+        <p>My passion for design grew out of working on the user interface of <a
+                href="https://github.com/frappe/erpnext" target="_blank">ERPNext</a>, an open-source business
+            application. After working at <a href="https://frappe.io" target="_blank">Frappé</a> for 5 years, I decided
+            to pursue a master's in Human-Computer Interaction Design.</p>
+
+        <p>After grad school, I worked as a Sr. Design Technologist at <a href="https://www.plenty.ag"
+                target="_blank">Plenty</a>, an indoor farming startup in South San Francisco. There, I designed and
+            developed specialized interfaces for understanding, analyzing, planning, and operating a hydroponic farm.
+            <em>(And, I get to eat some of the most delicious produce in the world!)</em>
+        </p>
+
+        <p>Currently, I am a Design Technology Lead at <a href="https://block.xyz" target="_blank">Block</a> (Square),
+            where I lead cross-functional projects to build design systems, expressive web experiences, and web platform
+            infrastructure.</p>
+
+        <p>For leisure, I read books, go to museums, and walk around to marvel at the beautiful undulating landscapes of
+            San Francisco.</p>
+
+        <p>I am always on the lookout for creative collaboration opportunities, especially those at the intersection of
+            design, accessibility, software, AI, and hardware.</p>
+
+        <p>You can reach me at <a href="mailto:hello+website@apd.is">hello@apd.is</a></p>
+
+    </section>
+    <aside class="col-xl-4 offset-xl-1 d-flex flex-row flex-xl-column">
         <figure class="item">
             <a href="/assets/images/anand-doshi.jpg" target="_blank">
                 <img src="/assets/images/anand-doshi.jpg">
             </a>
         </figure>
-    </section>
-</section>
-
-<section class="row">
-    <aside class="col-xl-4 offset-xl-1 d-flex flex-row flex-xl-column">
         <figure class="item">
             <a href="/assets/images/about-me/anand-augmented-reality.png" target="_blank">
                 <img src="/assets/images/about-me/anand-augmented-reality.png">
@@ -30,22 +93,6 @@ title: 'About Me'
             </a>
         </figure>
     </aside>
-    <section class="col-xl-7 order-xl-first">
-        <h3><strong>Hi, I am Anand</strong></h3>
-        <p>I design interfaces and write code for a living.</p>
-        
-        <p>My passion for design grew out of working on the user interface of <a href="https://github.com/frappe/erpnext" target="_blank">ERPNext</a>, an open-source business application. After working at <a href="https://frappe.io" target="_blank">Frappé</a> for 5 years, I decided to pursue a master's in UX Design.</p>
-        
-        <p>At present, I am working as a Sr. Design Technologist at <a href="https://www.plenty.ag" target="_blank">Plenty</a>, an indoor farming startup in South San Francisco. Here, I design and develop specialized interfaces for understanding, analyzing, planning, and operating a hydroponic farm. <em>(And, I get to eat some of the most delicious produce in the world!)</em></p>
-        
-        <p>For leisure, I read books, go to museums, and walk around to marvel at the beautiful undulating landscapes of San Francisco.</p>
-        
-        <p>I am always on the lookout for creative collaboration opportunities, especially those at the intersection of design, accessibility, software, AI, and hardware.</p>
-
-        <p>You can reach me at <a href="mailto:hello+website@apd.is">hello@apd.is</a></p>
-
-    </section>
-
 </section>
 
 <!-- Link to photography: /photography -->
