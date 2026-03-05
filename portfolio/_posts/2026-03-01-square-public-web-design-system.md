@@ -111,5 +111,5 @@ src: /assets/projects/square-public-web-design-system/design-system-thumbnail.av
   <a href="/assets/projects/square-public-web-design-system/design-system-footer.webp" target="_blank" class="no-decoration">
     <img src="/assets/projects/square-public-web-design-system/design-system-footer.webp" alt="" />
   </a>
-  <figcaption>FAQs</figcaption>
+  <figcaption>Footer</figcaption>
 </figure>
